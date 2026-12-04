@@ -1,7 +1,7 @@
 // Cloudflare Workers: statički sajt iz dist/ (Vite build).
 // "single-page-application" vraća index.html za sve rute (vue-router, history mode).
 {
-  "name": "titangroup",
+  "name": "titangroupnajnoviji",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
